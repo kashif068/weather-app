@@ -1,4 +1,4 @@
-.weather-container {
+/* .weather-container {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     max-width: 600px;
     margin: 200px auto;
@@ -83,4 +83,116 @@
     .weather-container input {
         width: 100%;
     }
+} */
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a1aaba, #243b55);
+}
+
+.app-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassmorphism Container */
+.weather-container {
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fff;
+}
+
+/* Title */
+.app-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #1b232d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #4d4f51;
+}
+
+/* Weather Card */
+.weather-card {
+  margin-top: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.weather-card img {
+  width: 80px;
+}
+
+.weather-card h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.description {
+  text-transform: capitalize;
+  opacity: 0.8;
+}
+
+/* Extra Info */
+.extra-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.extra-info div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 10px;
+  width: 45%;
+}
+
+/* Error */
+.error {
+  color: #ff6b6b;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
